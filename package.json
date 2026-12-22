@@ -1,3 +1,4 @@
+```json
 {
   "name": "myswasthya-frontend",
   "version": "1.0.0",
@@ -16,8 +17,8 @@
     "zxcvbn": "4.4.2"
   },
   "scripts": {
-    "start": "node init && react-scripts start",
-    "build": "node init && react-scripts build",
+    "start": "react-scripts start",
+    "build": "react-scripts build",
     "test": "react-scripts test",
     "lint": "eslint src/"
   },
@@ -40,3 +41,4 @@
     ]
   }
 }
+```
