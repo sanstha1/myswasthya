@@ -38,4 +38,4 @@ Thumbs.db
 *.tar
 
 public
-config.bat
+.env*
